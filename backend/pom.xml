@@ -29,7 +29,12 @@
             <artifactId>spring-webmvc</artifactId>
             <version>9.2.18</version>
         </dependency>
-        </dependencies>
+                <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-webmvc</artifactId>
+            <version>6.2.29</version>
+        </dependency>
+</dependencies>
     </dependencyManagement>
     <dependencies>
         <dependency>
